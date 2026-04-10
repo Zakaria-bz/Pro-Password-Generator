@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Strong Password Generator</h2>
+        
+        <p class="label-text">Generated password:</p>
+        
+        <div class="password-display">
+            <input type="text" id="password-result" placeholder="Click reload to start" readonly>
+            <i class="fa-solid fa-rotate-right" id="generate-btn"></i>
+        </div>
+
+        <div class="settings">
+            <label>Password Type:</label>
+            <select id="categories">
+                <option value="smart">كلمة سر ذكية (Mixed)</option>
+                <option value="random">عشوائية تماماً (All)</option>
+                <option value="easy">سهلة النطق (Letters only)</option>
+            </select>
+
+            <div class="length-container">
+                <label>Password Length: <span id="length-val">12</span></label>
+                <input type="range" id="length-slider" min="8" max="50" value="12">
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox" id="include-numbers" checked> Numbers
+                </label>
+                <label>
+                    <input type="checkbox" id="include-symbols" checked> Symbols
+                </label>
+            </div>
+        </div>
+
+        <button type="button" id="copy-btn">Copy Secure Password</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
